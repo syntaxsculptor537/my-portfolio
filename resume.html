@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Akriti Gupta - Resume</title>
+    <style>
+        @page {
+            size: letter;
+            margin: 0.4in 0.5in;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #111111;
+            line-height: 1.35;
+            font-size: 9.5pt;
+            background: #ffffff;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 12px;
+        }
+        .name {
+            font-size: 22pt;
+            font-weight: bold;
+            letter-spacing: -0.02em;
+            color: #111111;
+            margin-bottom: 3px;
+        }
+        .contact {
+            font-size: 9pt;
+            color: #333333;
+            margin-bottom: 3px;
+        }
+        .contact a {
+            color: #111111;
+            text-decoration: none;
+        }
+        .subtitle {
+            font-size: 9.5pt;
+            font-weight: normal;
+            color: #222222;
+        }
+        .section-title {
+            font-size: 10pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            color: #0F2C59;
+            border-bottom: 1px solid #0F2C59;
+            padding-bottom: 2px;
+            margin-top: 10px;
+            margin-bottom: 6px;
+        }
+        p {
+            font-size: 9pt;
+            line-height: 1.35;
+            color: #222222;
+            margin-bottom: 4px;
+        }
+        .skills-list p {
+            margin-bottom: 3px;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+        .item-title {
+            font-weight: bold;
+            font-size: 9.5pt;
+            color: #111111;
+        }
+        .item-date {
+            font-size: 9pt;
+            font-weight: normal;
+            color: #333333;
+            text-align: right;
+        }
+        .institution {
+            font-style: italic;
+            font-size: 9pt;
+            color: #333333;
+            margin-bottom: 3px;
+        }
+        ul {
+            list-style-type: disc;
+            margin-left: 18px;
+            margin-bottom: 6px;
+        }
+        li {
+            font-size: 9pt;
+            line-height: 1.35;
+            color: #222222;
+            margin-bottom: 2px;
+        }
+        .project-item {
+            margin-bottom: 6px;
+        }
+        .project-title {
+            font-weight: bold;
+            font-size: 9.5pt;
+            color: #111111;
+        }
+        .tech-stack {
+            font-style: italic;
+            font-size: 8.5pt;
+            color: #444444;
+            margin-bottom: 2px;
+        }
+        .cert-list li {
+            margin-bottom: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <div class="name">Akriti Gupta</div>
+        <div class="contact">
+            aakritisoni20@gmail.com &bull; github.com/syntaxsculptor537 &bull; linkedin.com/in/akriti-gupta-634491300
+        </div>
+        <div class="subtitle">Computer Science Engineer | SoftwareDevelopment&DevOps Fundamentals</div>
+    </div>
+
+    <!-- Professional Summary -->
+    <div class="section-title">PROFESSIONAL SUMMARY</div>
+    <p>
+        Motivated Computer Science undergraduate with hands-on experience in full-stack software development, SDLC workflows, and foundational DevOps concepts (Git, Docker, CI/CD, AWS). Proven ability to build secure, REST API-driven web applications and eager to contribute to development & operations collaboration as a fresher transitioning toward DevOps engineering.
+    </p>
+
+    <!-- Technical Skills -->
+    <div class="section-title">TECHNICAL SKILLS</div>
+    <div class="skills-list">
+        <p><strong>Programming:</strong> C, Python, JavaScript, HTML, CSS</p>
+        <p><strong>Frontend:</strong> React.js, Tailwind CSS, Bootstrap, HTML5, CSS3</p>
+        <p><strong>Backend:</strong> Node.js, Express.js, REST APIs</p>
+        <p><strong>Databases:</strong> MongoDB, MySQL</p>
+        <p><strong>DevOps & Cloud Fundamentals:</strong> Git, GitHub, Docker (Basic), AWS (Basic/Familiarity), CI/CD (basic), SDLC (basic)</p>
+        <p><strong>Tools:</strong> VS Code, Postman, Microsoft Excel</p>
+    </div>
+
+    <!-- Education -->
+    <div class="section-title">EDUCATION</div>
+    <div class="item-header">
+        <div class="item-title">Bachelor of Technology &ndash; Computer Science & Engineering</div>
+        <div class="item-date">2023 &ndash; 2027 (Expected)</div>
+    </div>
+    <div class="institution">Shri Shankaracharya Technical Campus, Bhilai | CGPA: 7.28 / 10.0 | Bhilai, Chhattisgarh, India</div>
+    <p><strong>Relevant Coursework:</strong> Data Structures & Algorithms, DBMS, Operating Systems, OOPs</p>
+
+    <!-- Professional Experience -->
+    <div class="section-title">PROFESSIONAL EXPERIENCE</div>
+    <div class="item-header">
+        <div class="item-title">Industrial Trainee &ndash; Project Based Training</div>
+        <div class="item-date">Aug 2025 &ndash; Sep 2025</div>
+    </div>
+    <div class="institution">Bhilai Steel Plant (BSP), SAIL | Bhilai, C.G.</div>
+    <ul>
+        <li>Developed a web-based GPF Management System following a structured SDLC workflow from requirements gathering through deployment.</li>
+        <li>Implemented CRUD operations, user authentication, and financial data tracking for employee provident fund records, ensuring data integrity and access control.</li>
+        <li>Designed administrative dashboards to monitor contributions, withdrawals, and account statements, improving operational visibility.</li>
+        <li>Awarded Excellent performance rating by Training Incharge, SAIL BSP (Regn. No. P25/5575).</li>
+    </ul>
+
+    <!-- Projects -->
+    <div class="section-title">PROJECTS</div>
+    
+    <div class="project-item">
+        <div class="project-title">AI Code Reviewer</div>
+        <div class="tech-stack">Tech Stack: React.js, Node.js, Express.js, AI API</div>
+        <p>Built a tool that automatically checks code for errors and suggests improvements using AI. The backend runs on Node.js and Express.js, while the React.js frontend shows the AI's feedback instantly with clear, color-coded code highlighting. This project helped me understand how AI can speed up everyday developer work.</p>
+    </div>
+
+    <div class="project-item">
+        <div class="project-title">AI Research Paper Analysis</div>
+        <div class="tech-stack">Tech Stack: Python, NLP, AI API, React.js</div>
+        <p>Created a tool that reads research papers and gives a quick, easy-to-understand summary of the key points, methods, and findings. It uses AI and natural language processing to pull out the important information so users don't have to read the entire paper. Built a simple interface where users can upload a paper and get instant, organized summaries.</p>
+    </div>
+
+    <div class="project-item">
+        <div class="project-title">Cyber Security Awareness System</div>
+        <div class="tech-stack">Tech Stack: React.js, HTML5, CSS3, JavaScript</div>
+        <p>Designed an interactive website that teaches people how to stay safe online through fun quizzes and lessons. It covers real-world topics like spotting phishing emails, creating strong passwords, and safe browsing habits. The platform rewards users as they learn, making cybersecurity education simple and engaging for beginners.</p>
+    </div>
+
+    <div class="project-item">
+        <div class="project-title">Banking Fraud Detection System</div>
+        <div class="tech-stack">Tech Stack: Python, Machine Learning, React.js</div>
+        <p>Built a system at the Cognizant Technoverse Hackathon that flags suspicious banking transactions in real time using machine learning. It analyzes transaction patterns to spot unusual activity and alerts users before fraud happens. Designed a simple dashboard to display flagged transactions and risk scores clearly.</p>
+    </div>
+
+    <!-- Certifications -->
+    <div class="section-title">CERTIFICATIONS</div>
+    <ul class="cert-list">
+        <li>IBM SkillsBuild &ndash; Project Based Learning Program: Front-End Web Development</li>
+        <li>JPMorgan Chase &ndash; Software Engineering Job Simulation</li>
+        <li>Deloitte Australia &ndash; Data Analytics Job Simulation</li>
+        <li>Accenture FutureSkills Prime &ndash; Data Processing and Visualization</li>
+        <li>Certificate of Appreciation &ndash; Cognizant Technoverse Hackathon 2026</li>
+        <li>NASSCOM &ndash; Digital Application Fundamentals</li>
+    </ul>
+
+    <!-- Languages -->
+    <div class="section-title">LANGUAGES</div>
+    <p>English (Professional) &bull; Hindi (Native)</p>
+
+</body>
+</html>
